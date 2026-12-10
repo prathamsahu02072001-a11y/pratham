@@ -1,0 +1,6 @@
+{
+  "name": "DataMind AI",
+  "description": "Intelligent Data Analytics & Machine Learning Advisor — Transform raw datasets into structured data profiles, quality diagnostics, and dynamic machine learning recommendations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
